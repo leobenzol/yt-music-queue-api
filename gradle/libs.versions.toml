@@ -6,7 +6,7 @@ smali = "d92701d947"
 gson = "2.14.0"
 android-json = "0.0.20131108.vaadin1"
 junit = "5.14.4"
-protobuf = "0.10.0"
+protobuf = "0.10.1"
 protoc = "4.36.1"
 
 [libraries]
